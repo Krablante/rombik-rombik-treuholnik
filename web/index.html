@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#00595b">
   <title>Ромбик ромбик треугольник</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" href="heart.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="desk.js"></script>
 </head>
@@ -14,6 +14,7 @@
     <header class="titlebar">
       <span class="floppy" aria-hidden="true"></span>
       <h1 id="window-title">Turbo Pascal</h1>
+      <span class="hearts" aria-hidden="true">♥</span>
       <span class="dos-path">C:\PASCAL\BIN</span>
     </header>
 
@@ -24,6 +25,11 @@
     </div>
 
     <div class="workbench">
+      <p class="dedication">
+        <span class="hearts" aria-hidden="true">♥ ♥ ♥</span>
+        С любовью для Алии
+        <span class="hearts" aria-hidden="true">♥ ♥ ♥</span>
+      </p>
       <div class="programs" role="tablist" aria-label="Программы">
         <button class="program" type="button" role="tab" id="tab-rombik" data-program="rombik" aria-controls="program-panel" aria-selected="true">
           <span class="program-icon" aria-hidden="true">♦</span> Ромбик ромбик треугольник
@@ -39,18 +45,21 @@
             <span class="editor-title" id="filename">ROMBIK.PAS</span>
           </header>
           <pre class="editor-body" tabindex="0" aria-label="Код Pascal"><code id="source"></code></pre>
-          <footer class="editor-footer"><span id="line-count"></span></footer>
+          <footer class="editor-footer">
+            <span id="line-count"></span>
+            <span class="hearts" aria-hidden="true">♥ ♥ ♥</span>
+          </footer>
         </section>
 
         <section class="monitor" aria-labelledby="screen-title">
           <header class="monitor-bar">
-            <span class="monitor-dot" aria-hidden="true"></span>
+            <span class="hearts" aria-hidden="true">♥</span>
             <h2 id="screen-title">Графический экран</h2>
             <span id="screen-mode" class="screen-mode">BGI</span>
           </header>
           <div class="screen">
             <div class="graphics" id="graphics">
-              <canvas id="bgi" width="320" height="200" role="img" aria-label="Розовый ромб, голубой ромб и жёлтый треугольник на чёрном фоне"></canvas>
+              <canvas id="bgi" width="320" height="200" role="img" aria-label="Розовый ромб, голубой ромб и жёлтый треугольник в обрамлении сердечек"></canvas>
             </div>
             <div class="console" id="console" hidden>
               <div class="console-prompt" aria-hidden="true">C:\PASCAL&gt;ABSDEMO.EXE</div>
@@ -65,6 +74,7 @@
                   <span id="number-error" class="number-error"></span>
                 </output>
               </form>
+              <div class="console-hearts hearts" aria-hidden="true">♥ ♥ ♥ ♥ ♥ ♥ ♥</div>
             </div>
           </div>
           <footer class="monitor-footer">

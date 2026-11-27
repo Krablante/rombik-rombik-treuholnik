@@ -9,7 +9,7 @@ begin
 end;
 
 begin
-  InitGraph;
+  InitGraph; HeartBorder;
   SetColor(LightMagenta);
   Romb(60, 98);
   SetColor(LightCyan);

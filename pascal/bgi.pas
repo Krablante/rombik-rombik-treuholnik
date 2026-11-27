@@ -8,6 +8,7 @@ const
   Yellow = '#ffff55';
 
 procedure InitGraph;
+procedure HeartBorder;
 procedure SetColor(const Color: String);
 procedure MoveTo(X, Y: Integer);
 procedure LineTo(X, Y: Integer);
@@ -67,6 +68,37 @@ begin
       PenY := PenY + StepY;
     end;
   until False;
+end;
+
+procedure DrawHeart(X, Y: Integer);
+const
+  Pixels: array[0..5] of string = (
+    '0110110',
+    '1111111',
+    '1111111',
+    '0111110',
+    '0011100',
+    '0001000'
+  );
+var
+  Row, Col: Integer;
+begin
+  for Row := Low(Pixels) to High(Pixels) do
+    for Col := 1 to Length(Pixels[Row]) do
+      if Pixels[Row][Col] = '1' then
+        Screen.FillRect(X + 2 * (Col - 1), Y + 2 * Row, 2, 2);
+end;
+
+procedure HeartBorder;
+var
+  I: Integer;
+begin
+  for I := 0 to 4 do
+  begin
+    if Odd(I) then SetColor('#ffc0de') else SetColor('#e65e98');
+    DrawHeart(37 + 58 * I, 29);
+    DrawHeart(269 - 58 * I, 156);
+  end;
 end;
 
 end.

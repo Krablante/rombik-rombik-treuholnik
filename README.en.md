@@ -4,7 +4,7 @@
 
 Two Pascal programs in a browser window styled after Turbo Pascal. The first draws two rhombuses and a triangle. The second calculates `Abs(x)` for an integer.
 
-![ROMBIK.PAS and the graphics screen with two rhombuses and a triangle](docs/screenshot.png)
+![Turbo Pascal window with the dedication “With love for Alia” and two rhombuses and a triangle framed by hearts](docs/screenshot.png)
 
 `Ctrl+F9` runs the selected program, and `Alt+F5` toggles the output view. The menu buttons also work on phones. In the «Паскаль абс» tab, press Enter or click «Ввод» to submit the number.
 
