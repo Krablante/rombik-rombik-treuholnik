@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00595b">
+  <title>Ромбик ромбик треугольник</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="desk.js"></script>
+</head>
+<body>
+  <main class="window" aria-labelledby="window-title">
+    <header class="titlebar">
+      <span class="floppy" aria-hidden="true"></span>
+      <h1 id="window-title">Turbo Pascal</h1>
+      <span class="dos-path">C:\PASCAL\BIN</span>
+    </header>
+
+    <div class="menu" aria-label="Команды">
+      <a id="download" href="pascal/rombik.pas" download><span class="mnemonic">И</span>сходник</a>
+      <button type="button" id="run" aria-keyshortcuts="Control+F9"><span class="mnemonic">З</span>апуск</button>
+      <button type="button" id="toggle-screen" aria-keyshortcuts="Alt+F5" aria-pressed="false"><span class="mnemonic">Э</span>кран</button>
+    </div>
+
+    <div class="workbench">
+      <div class="programs" role="tablist" aria-label="Программы">
+        <button class="program" type="button" role="tab" id="tab-rombik" data-program="rombik" aria-controls="program-panel" aria-selected="true">
+          <span class="program-icon" aria-hidden="true">♦</span> Ромбик ромбик треугольник
+        </button>
+        <button class="program" type="button" role="tab" id="tab-absdemo" data-program="absdemo" aria-controls="program-panel" aria-selected="false" tabindex="-1">
+          <span class="program-icon" aria-hidden="true">|x|</span> Паскаль абс
+        </button>
+      </div>
+
+      <div class="panels" id="program-panel" role="tabpanel" aria-labelledby="tab-rombik">
+        <section class="editor" aria-labelledby="filename">
+          <header class="editor-bar">
+            <span class="editor-title" id="filename">ROMBIK.PAS</span>
+          </header>
+          <pre class="editor-body" tabindex="0" aria-label="Код Pascal"><code id="source"></code></pre>
+          <footer class="editor-footer"><span id="line-count"></span></footer>
+        </section>
+
+        <section class="monitor" aria-labelledby="screen-title">
+          <header class="monitor-bar">
+            <span class="monitor-dot" aria-hidden="true"></span>
+            <h2 id="screen-title">Графический экран</h2>
+            <span id="screen-mode" class="screen-mode">BGI</span>
+          </header>
+          <div class="screen">
+            <div class="graphics" id="graphics">
+              <canvas id="bgi" width="320" height="200" role="img" aria-label="Розовый ромб, голубой ромб и жёлтый треугольник на чёрном фоне"></canvas>
+            </div>
+            <div class="console" id="console" hidden>
+              <div class="console-prompt" aria-hidden="true">C:\PASCAL&gt;ABSDEMO.EXE</div>
+              <form id="abs-form" autocomplete="off">
+                <div class="console-input">
+                  <label for="number">x =</label>
+                  <input type="text" id="number" value="-42" spellcheck="false" aria-label="Целое число x" aria-describedby="number-error">
+                  <button type="submit">Ввод</button>
+                </div>
+                <output class="console-result" for="number" aria-live="polite" aria-atomic="true">
+                  <span id="expression"></span> <strong id="result"></strong>
+                  <span id="number-error" class="number-error"></span>
+                </output>
+              </form>
+            </div>
+          </div>
+          <footer class="monitor-footer">
+            <span id="screen-status" role="status">Загрузка</span>
+            <span id="screen-format">320×200</span>
+          </footer>
+        </section>
+      </div>
+    </div>
+
+    <footer class="statusbar">
+      <button type="button" id="run-key" aria-label="Запуск, Control F9"><kbd>Ctrl+F9</kbd><span>Запуск</span></button>
+      <button type="button" id="screen-key" aria-label="Экран, Alt F5" aria-pressed="false"><kbd>Alt+F5</kbd><span>Экран</span></button>
+      <span class="compiler">Pas2JS 3.0.1</span>
+    </footer>
+  </main>
+  <noscript>Для запуска программ включите JavaScript.</noscript>
+</body>
+</html>

@@ -1,0 +1,10 @@
+WebPlus IBM VGA 8x16, The Ultimate Oldschool PC Font Pack v2.2
+Copyright © 2016–2020 VileR. Unmodified.
+https://int10h.org/oldschool-pc-fonts/
+CC BY-SA 4.0. See fonts/LICENSE.TXT.
+
+Pas2JS 3.0.1 runtime, Free Pascal Development Team
+Pascal source: https://gitlab.com/freepascal.org/fpc/pas2js/-/tree/release_3_0_1/packages/rtl
+Distribution with rtl.js: https://downloads.freepascal.org/fpc/contrib/pas2js/3.0.1/
+GNU LGPL 2.1 with the Free Pascal linking exception.
+See pas2js-license/COPYING.txt and pas2js-license/LICENSE.
